@@ -1,0 +1,5 @@
+*.pgn
+*.txt
+*.txt#
+__pycache__/
+.env
